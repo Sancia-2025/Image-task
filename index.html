@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Image Gallery</h1>
+    <p class="subtitle">Click an image to view — hover to zoom</p>
+  </header>
+
+  <main>
+    <section class="gallery" id="gallery">
+      <!-- Sample image card -->
+      <!-- Repeat these .card blocks or generate them dynamically -->
+      <figure class="card">
+        <img src="images/img1.jpg" alt="Description 1" data-full="images/img1.jpg" loading="lazy">
+        <figcaption>Photo 1</figcaption>
+      </figure>
+
+      <figure class="card">
+        <img src="images/img2.jpg" alt="Description 2" data-full="images/img2.jpg" loading="lazy">
+        <figcaption>Photo 2</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="images/img3.jpg" alt="Description 3" data-full="images/img3.jpg" loading="lazy">
+        <figcaption>Photo 3</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="images/img4.jpg" alt="Description 4" data-full="images/img4.jpg" loading="lazy">
+        <figcaption>Photo 4</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="images/img5.jpg" alt="Description 5" data-full="images/img5.jpg" loading="lazy">
+        <figcaption>Photo 5</figcaption>
+      </figure>
+       <figure class="card">
+        <img src="images/img6.jpg" alt="Description 6" data-full="images/img6.jpg" loading="lazy">
+        <figcaption>Photo 6</figcaption>
+      </figure>
+       <figure class="card">
+        <img src="images/img7.jpg" alt="Description 7" data-full="images/img7.jpg" loading="lazy">
+        <figcaption>Photo 7</figcaption>
+      </figure>
+
+
+      <!-- ... more cards -->
+    </section>
+  </main>
+
+  <!-- Modal / Lightbox -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="close-btn" id="closeBtn" aria-label="Close preview">&times;</button>
+    <div class="modal-content" id="modalContent">
+      <img src="" alt="" id="modalImage">
+      <p id="modalCaption" class="modal-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
